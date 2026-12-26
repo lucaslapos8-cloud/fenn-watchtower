@@ -1,0 +1,41 @@
+MIT License
+
+Copyright (c) 2026 Lujlap
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-------------------------------------------------------------------------------
+
+Additional notice (part of the conditions above, not a change to them):
+
+Watchtower is not an antivirus and does not replace one. It points out programs
+by simple rules. It can miss harmful software, and it can call harmless software
+suspicious. Its groups, names, reasons and advice are estimates and may be
+incomplete or wrong. It can end programs, keep them from starting (through a
+setting of Windows) and cut them from the internet (through Windows' firewall),
+each time only after the user confirms it. Doing so can lose unsaved work or
+make programs or Windows itself stop working properly. The user decides what is
+ended, blocked, trusted or ignored and does so entirely at their own risk. To
+the maximum extent permitted by applicable law, the authors and copyright
+holders are not liable for any loss of data, work, income or time, for any harm
+done by software it did or did not point out, or for any direct, indirect,
+incidental, special or consequential damages, arising from the installation or
+use of the Software. The Software is not affiliated with or endorsed by
+Microsoft, VirusTotal, the developers of Fenn, or any app it names; the names
+belong to their respective owners.

@@ -1,0 +1,11 @@
+# What runs on this PC, where does it come from, and is it up to something?
+# Bubbles in groups, reasons in plain words, a timeline, and a way to stop it.
+id = "watchtower"
+name = "Watchtower"
+icon = "shield-check"
+size = "wide"
+run = ["python", "main.py"]
+page_size = [460, 380]
+description = "See what runs on your PC and where it comes from: bubbles in groups, reasons for anything suspicious, a timeline of starts, installs, mic, camera and internet. End, block or cut off a program."
+author = "Lujlap"
+version = "1.0.0"
